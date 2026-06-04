@@ -21,6 +21,10 @@ Windows Copilot gets a dedicated hardware button on newer keyboards that toggles
  
 - [Claude desktop app](https://claude.ai/download)
 - [Microsoft PowerToys](https://github.com/microsoft/PowerToys/releases)
+
+> [!NOTE]  
+> This has only been tested on Windows 11. It should theoretically work for Windows 10 as well. Please feel free to open a pull request and change this message if you have had success on Windows 10.
+
 ### Steps
  
 1. **Copy the scripts:** place both files in the same folder, e.g. `C:\Scripts\toggle_claude\`
@@ -29,6 +33,7 @@ Windows Copilot gets a dedicated hardware button on newer keyboards that toggles
 2. **Open PowerToys** → **Keyboard Manager** → **Remap a shortcut** → click **+**
 3. **Set the shortcut:**
    - Shortcut: `Right Ctrl + .`
+        - You can set this to any other key combination that you please.
    - Action: `Run Program`
    - Program: `C:\Windows\System32\wscript.exe`
    - Args: `"C:\Scripts\toggle_claude\toggle_claude.vbs"`
